@@ -1,9 +1,9 @@
 # prj1-data warehouse from Data with Baraa
 building data warehouse
-# prj1- — Dự án Xây dựng Data Warehouse
+# prj1-data warehouse from Data with Baraa — Dự án Xây dựng Data Warehouse
 
 ## Giới thiệu
-Dự án **prj1-** xây dựng một **Data Warehouse** (kho dữ liệu) hoàn chỉnh nhằm tập trung, làm sạch, chuẩn hóa và tích hợp dữ liệu từ nhiều nguồn khác nhau để phục vụ phân tích và báo cáo kinh doanh (BI).
+Dự án ** prj1-data warehouse from Data with Baraa** xây dựng một **Data Warehouse** (kho dữ liệu) hoàn chỉnh nhằm tập trung, làm sạch, chuẩn hóa và tích hợp dữ liệu từ nhiều nguồn khác nhau để phục vụ phân tích và báo cáo kinh doanh (BI).
 
 ## Mục tiêu dự án
 - Thu thập và lưu trữ dữ liệu thô từ các nguồn dữ liệu đầu vào.
@@ -28,7 +28,7 @@ Dự án được gợi ý tổ chức theo mô hình phân tầng (ví dụ: **
 
 ## Cấu trúc thư mục
 ```text
-prj1-/
+ prj1-data warehouse from Data with Baraa/
 ├── datasets/       # Dữ liệu nguồn (CSV, Excel, JSON, ...) phục vụ nạp vào kho dữ liệu
 ├── docs/           # Tài liệu dự án, sơ đồ kiến trúc, ERD, data dictionary
 ├── scripts/        # Mã nguồn tạo database, schema và các script ETL/ELT (Bronze/Silver/Gold)
@@ -41,7 +41,7 @@ prj1-/
 1. **Clone repository:**
    ```bash
    git clone [https://github.com/tranleanhkhoa321/prj1-.git](https://github.com/tranleanhkhoa321/prj1-.git)
-   cd prj1-
+   cd  prj1-data warehouse from Data with Baraa
    ```
 2. **Chuẩn bị môi trường & cơ sở dữ liệu:**
    - Cài đặt `[tên DBMS / công cụ]` và cấu hình kết nối.
